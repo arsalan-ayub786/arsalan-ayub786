@@ -24,3 +24,15 @@
 - 🔭 Building web apps and Android apps with Python, Flutter and modern web technologies
 - 🌱 Currently improving my skills in **Full Stack Development** through internships and real projects
 - 🎯 Goal: a career as a professional Software Engineer and Full Stack Developer
+
+
+<h2 align="center">📊 GitHub Stats</h2>
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=arsalan-ayub786&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arsalan-ayub786&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=arsalan-ayub786&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
