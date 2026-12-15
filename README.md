@@ -14,3 +14,13 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,python,dart,flutter,firebase,oracle,git,github,vscode,figma,ps,ai&perline=7" alt="Tech stack" />
 </p>
+
+
+<h2 align="center">👨‍💻 About Me</h2>
+
+- 🎓 BS Software Engineering student at **The Islamia University of Bahawalpur**
+- 📍 Based in **Bahawalpur, Pakistan**
+- 💼 **Full Stack Development Intern** at **CodeAlpha**, building an E-commerce Store and a Social Media Platform with Node.js and Express.js
+- 🔭 Building web apps and Android apps with Python, Flutter and modern web technologies
+- 🌱 Currently improving my skills in **Full Stack Development** through internships and real projects
+- 🎯 Goal: a career as a professional Software Engineer and Full Stack Developer
