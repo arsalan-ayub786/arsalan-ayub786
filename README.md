@@ -36,3 +36,52 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=arsalan-ayub786&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
+
+
+<h2 align="center">🚀 Featured Projects</h2>
+
+<p align="center">
+  <a href="https://github.com/arsalan-ayub786/aivora">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=arsalan-ayub786&repo=aivora&theme=tokyonight&hide_border=true" alt="AIVORA" />
+  </a>
+  <a href="https://github.com/arsalan-ayub786/school-management-system">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=arsalan-ayub786&repo=school-management-system&theme=tokyonight&hide_border=true" alt="School Management System" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/arsalan-ayub786/CodeAlpha_EcommerceStore">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=arsalan-ayub786&repo=CodeAlpha_EcommerceStore&theme=tokyonight&hide_border=true" alt="E-commerce Store" />
+  </a>
+  <a href="https://github.com/arsalan-ayub786/CodeAlpha_SocialMediaPlatform">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=arsalan-ayub786&repo=CodeAlpha_SocialMediaPlatform&theme=tokyonight&hide_border=true" alt="Social Media Platform" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/arsalan-ayub786/responsive-frontend-interface">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=arsalan-ayub786&repo=responsive-frontend-interface&theme=tokyonight&hide_border=true" alt="Responsive Frontend Interface" />
+  </a>
+  <a href="https://github.com/arsalan-ayub786/task-api">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=arsalan-ayub786&repo=task-api&theme=tokyonight&hide_border=true" alt="Task API" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/arsalan-ayub786/codealpha_tasks">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=arsalan-ayub786&repo=codealpha_tasks&theme=tokyonight&hide_border=true" alt="CodeAlpha Python Tasks" />
+  </a>
+</p>
+
+<h3 align="center">🌐 Live Demos</h3>
+
+<p align="center">
+  🤖 <a href="https://aivora-guide.web.app">AIVORA</a> &nbsp;|&nbsp;
+  🏫 <a href="https://sms-arsalan-iub-bwp.web.app">School Management System</a> &nbsp;|&nbsp;
+  🛒 <a href="https://shopeasy-arsalan-ccb79.containers.snapdeploy.app">E-commerce Store</a>
+</p>
+
+<p align="center">
+  💬 <a href="https://vibely-arsalan-ccb79.containers.snapdeploy.app">Vibely</a> &nbsp;|&nbsp;
+  📅 <a href="https://arsalan-ayub786.github.io/responsive-frontend-interface/">Study Planner</a>
+</p>
