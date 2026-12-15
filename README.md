@@ -41,6 +41,12 @@
 <h2 align="center">🚀 Featured Projects</h2>
 
 <p align="center">
+  <a href="https://github.com/arsalan-ayub786/arsalan-ayub786.github.io">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=arsalan-ayub786&repo=arsalan-ayub786.github.io&theme=tokyonight&hide_border=true" alt="Portfolio Website" />
+  </a>
+</p>
+
+<p align="center">
   <a href="https://github.com/arsalan-ayub786/aivora">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=arsalan-ayub786&repo=aivora&theme=tokyonight&hide_border=true" alt="AIVORA" />
   </a>
@@ -76,12 +82,13 @@
 <h3 align="center">🌐 Live Demos</h3>
 
 <p align="center">
+  🌟 <a href="https://arsalan-ayub786.github.io/">Portfolio Website</a> &nbsp;|&nbsp;
   🤖 <a href="https://aivora-guide.web.app">AIVORA</a> &nbsp;|&nbsp;
-  🏫 <a href="https://sms-arsalan-iub-bwp.web.app">School Management System</a> &nbsp;|&nbsp;
-  🛒 <a href="https://shopeasy-arsalan-ccb79.containers.snapdeploy.app">E-commerce Store</a>
+  🏫 <a href="https://sms-arsalan-iub-bwp.web.app">School Management System</a>
 </p>
 
 <p align="center">
+  🛒 <a href="https://shopeasy-arsalan-ccb79.containers.snapdeploy.app">E-commerce Store</a> &nbsp;|&nbsp;
   💬 <a href="https://vibely-arsalan-ccb79.containers.snapdeploy.app">Vibely</a> &nbsp;|&nbsp;
   📅 <a href="https://arsalan-ayub786.github.io/responsive-frontend-interface/">Study Planner</a>
 </p>
