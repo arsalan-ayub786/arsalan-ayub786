@@ -94,40 +94,40 @@
 </p>
 
 
-<h2 align="center">🖼️ Project Screenshots</h2>
+<h2 align="center">✨ Project Showcase</h2>
 
-<h3 align="center"><a href="https://arsalan-ayub786.github.io/">🌟 Portfolio Website</a></h3>
 <p align="center">
-  <img src="portfolio-1.png" width="48%" alt="Portfolio 1" />
-  <img src="portfolio-2.png" width="48%" alt="Portfolio 2" />
+  <a href="https://arsalan-ayub786.github.io/">
+    <img src="showcase-portfolio.svg" width="100%" alt="Portfolio Website" />
+  </a>
 </p>
 
-<h3 align="center"><a href="https://aivora-guide.web.app">🤖 AIVORA</a></h3>
 <p align="center">
-  <img src="aivora-1.png" width="48%" alt="AIVORA 1" />
-  <img src="aivora-2.png" width="48%" alt="AIVORA 2" />
+  <a href="https://aivora-guide.web.app">
+    <img src="showcase-aivora.svg" width="100%" alt="AIVORA" />
+  </a>
 </p>
 
-<h3 align="center"><a href="https://sms-arsalan-iub-bwp.web.app">🏫 School Management System</a></h3>
 <p align="center">
-  <img src="sms-1.png" width="48%" alt="School Management System 1" />
-  <img src="sms-2.png" width="48%" alt="School Management System 2" />
+  <a href="https://sms-arsalan-iub-bwp.web.app">
+    <img src="showcase-sms.svg" width="100%" alt="School Management System" />
+  </a>
 </p>
 
-<h3 align="center"><a href="https://shopeasy-arsalan-ccb79.containers.snapdeploy.app">🛒 E-commerce Store</a></h3>
 <p align="center">
-  <img src="ecommerce-1.png" width="48%" alt="E-commerce Store 1" />
-  <img src="ecommerce-2.png" width="48%" alt="E-commerce Store 2" />
+  <a href="https://shopeasy-arsalan-ccb79.containers.snapdeploy.app">
+    <img src="showcase-ecommerce.svg" width="100%" alt="E-commerce Store" />
+  </a>
 </p>
 
-<h3 align="center"><a href="https://vibely-arsalan-ccb79.containers.snapdeploy.app">💬 Vibely</a></h3>
 <p align="center">
-  <img src="vibely-1.png" width="48%" alt="Vibely 1" />
-  <img src="vibely-2.png" width="48%" alt="Vibely 2" />
+  <a href="https://vibely-arsalan-ccb79.containers.snapdeploy.app">
+    <img src="showcase-vibely.svg" width="100%" alt="Vibely" />
+  </a>
 </p>
 
-<h3 align="center"><a href="https://arsalan-ayub786.github.io/responsive-frontend-interface/">📅 Study Planner</a></h3>
 <p align="center">
-  <img src="planner-1.png" width="48%" alt="Study Planner 1" />
-  <img src="planner-2.png" width="48%" alt="Study Planner 2" />
+  <a href="https://arsalan-ayub786.github.io/responsive-frontend-interface/">
+    <img src="showcase-planner.svg" width="100%" alt="Study Planner" />
+  </a>
 </p>
