@@ -94,6 +94,12 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=arsalan-ayub786&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
+<h3 align="center">🧊 My Contributions in 3D</h3>
+
+<p align="center">
+  <img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph" />
+</p>
+
 
 <p align="center">
   <img src="motto-banner.svg" width="100%" alt="Engineer the logic. Design the experience. Grow the reach." />
