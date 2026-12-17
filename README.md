@@ -98,3 +98,18 @@
 <p align="center">
   <img src="motto-banner.svg" width="100%" alt="Engineer the logic. Design the experience. Grow the reach." />
 </p>
+
+
+<h2 align="center">🌐 Let's Connect</h2>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/muhammad-arsalan-ayub-777b75355"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.instagram.com/arsalanvisuals900"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="mailto:arsalanayub694@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://wa.me/923700023330"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
+  <a href="https://arsalan-ayub786.github.io/"><img src="https://img.shields.io/badge/Portfolio-FFB300?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
+</p>
+
+<p align="center">
+  <i>Open to internships, freelance work and collaborations</i>
+</p>
