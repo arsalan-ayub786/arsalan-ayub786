@@ -8,23 +8,81 @@
 
 </div>
 
+<h2 align="center">👨‍💻 About Me</h2>
+
+<p align="center">
+  <img src="about-card.svg" width="100%" alt="About Muhammad Arsalan Ayub" />
+</p>
 
 <h2 align="center">🛠️ Tech Stack</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,dart,flutter,firebase,oracle,git,github,vscode,figma,ps,ai&perline=7" alt="Tech stack" />
+  <img src="tech-stack.svg" width="100%" alt="Tech stack" />
 </p>
 
+<h2 align="center">🚀 Featured Projects</h2>
 
-<h2 align="center">👨‍💻 About Me</h2>
+<p align="center"><i>Click a card or a button to open the live project</i></p>
 
-- 🎓 BS Software Engineering student at **The Islamia University of Bahawalpur**
-- 📍 Based in **Bahawalpur, Pakistan**
-- 💼 **Full Stack Development Intern** at **CodeAlpha**, building an E-commerce Store and a Social Media Platform with Node.js and Express.js
-- 🔭 Building web apps and Android apps with Python, Flutter and modern web technologies
-- 🌱 Currently improving my skills in **Full Stack Development** through internships and real projects
-- 🎯 Goal: a career as a professional Software Engineer and Full Stack Developer
+<p align="center">
+  <a href="https://arsalan-ayub786.github.io/">
+    <img src="showcase-portfolio.svg" width="100%" alt="Portfolio Website" />
+  </a>
+  <br/>
+  <a href="https://arsalan-ayub786.github.io/"><img src="https://img.shields.io/badge/Live_Demo-FFB300?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo"/></a>
+  <a href="https://github.com/arsalan-ayub786/arsalan-ayub786.github.io"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/></a>
+</p>
 
+<p align="center">
+  <a href="https://aivora-guide.web.app">
+    <img src="showcase-aivora.svg" width="100%" alt="AIVORA" />
+  </a>
+  <br/>
+  <a href="https://aivora-guide.web.app"><img src="https://img.shields.io/badge/Live_Demo-22D3EE?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo"/></a>
+  <a href="https://github.com/arsalan-ayub786/aivora"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/></a>
+</p>
+
+<p align="center">
+  <a href="https://sms-arsalan-iub-bwp.web.app">
+    <img src="showcase-sms.svg" width="100%" alt="School Management System" />
+  </a>
+  <br/>
+  <a href="https://sms-arsalan-iub-bwp.web.app"><img src="https://img.shields.io/badge/Live_Demo-34D399?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo"/></a>
+  <a href="https://github.com/arsalan-ayub786/school-management-system"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/></a>
+</p>
+
+<p align="center">
+  <a href="https://shopeasy-arsalan-ccb79.containers.snapdeploy.app">
+    <img src="showcase-ecommerce.svg" width="100%" alt="E-commerce Store" />
+  </a>
+  <br/>
+  <a href="https://shopeasy-arsalan-ccb79.containers.snapdeploy.app"><img src="https://img.shields.io/badge/Live_Demo-FB923C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo"/></a>
+  <a href="https://github.com/arsalan-ayub786/CodeAlpha_EcommerceStore"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/></a>
+</p>
+
+<p align="center">
+  <a href="https://vibely-arsalan-ccb79.containers.snapdeploy.app">
+    <img src="showcase-vibely.svg" width="100%" alt="Vibely" />
+  </a>
+  <br/>
+  <a href="https://vibely-arsalan-ccb79.containers.snapdeploy.app"><img src="https://img.shields.io/badge/Live_Demo-F472B6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo"/></a>
+  <a href="https://github.com/arsalan-ayub786/CodeAlpha_SocialMediaPlatform"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/></a>
+</p>
+
+<p align="center">
+  <a href="https://arsalan-ayub786.github.io/responsive-frontend-interface/">
+    <img src="showcase-planner.svg" width="100%" alt="Study Planner" />
+  </a>
+  <br/>
+  <a href="https://arsalan-ayub786.github.io/responsive-frontend-interface/"><img src="https://img.shields.io/badge/Live_Demo-2DD4BF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo"/></a>
+  <a href="https://github.com/arsalan-ayub786/responsive-frontend-interface"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/></a>
+</p>
+
+<p align="center">
+  More repositories:
+  <a href="https://github.com/arsalan-ayub786/task-api">Task API</a> &nbsp;·&nbsp;
+  <a href="https://github.com/arsalan-ayub786/codealpha_tasks">CodeAlpha Python Tasks</a>
+</p>
 
 <h2 align="center">📊 GitHub Stats</h2>
 
@@ -37,97 +95,6 @@
   <img src="https://streak-stats.demolab.com?user=arsalan-ayub786&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
-
-<h2 align="center">🚀 Featured Projects</h2>
-
 <p align="center">
-  <a href="https://github.com/arsalan-ayub786/arsalan-ayub786.github.io">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=arsalan-ayub786&repo=arsalan-ayub786.github.io&theme=tokyonight&hide_border=true" alt="Portfolio Website" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/arsalan-ayub786/aivora">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=arsalan-ayub786&repo=aivora&theme=tokyonight&hide_border=true" alt="AIVORA" />
-  </a>
-  <a href="https://github.com/arsalan-ayub786/school-management-system">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=arsalan-ayub786&repo=school-management-system&theme=tokyonight&hide_border=true" alt="School Management System" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/arsalan-ayub786/CodeAlpha_EcommerceStore">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=arsalan-ayub786&repo=CodeAlpha_EcommerceStore&theme=tokyonight&hide_border=true" alt="E-commerce Store" />
-  </a>
-  <a href="https://github.com/arsalan-ayub786/CodeAlpha_SocialMediaPlatform">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=arsalan-ayub786&repo=CodeAlpha_SocialMediaPlatform&theme=tokyonight&hide_border=true" alt="Social Media Platform" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/arsalan-ayub786/responsive-frontend-interface">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=arsalan-ayub786&repo=responsive-frontend-interface&theme=tokyonight&hide_border=true" alt="Responsive Frontend Interface" />
-  </a>
-  <a href="https://github.com/arsalan-ayub786/task-api">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=arsalan-ayub786&repo=task-api&theme=tokyonight&hide_border=true" alt="Task API" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/arsalan-ayub786/codealpha_tasks">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=arsalan-ayub786&repo=codealpha_tasks&theme=tokyonight&hide_border=true" alt="CodeAlpha Python Tasks" />
-  </a>
-</p>
-
-<h3 align="center">🌐 Live Demos</h3>
-
-<p align="center">
-  🌟 <a href="https://arsalan-ayub786.github.io/">Portfolio Website</a> &nbsp;|&nbsp;
-  🤖 <a href="https://aivora-guide.web.app">AIVORA</a> &nbsp;|&nbsp;
-  🏫 <a href="https://sms-arsalan-iub-bwp.web.app">School Management System</a>
-</p>
-
-<p align="center">
-  🛒 <a href="https://shopeasy-arsalan-ccb79.containers.snapdeploy.app">E-commerce Store</a> &nbsp;|&nbsp;
-  💬 <a href="https://vibely-arsalan-ccb79.containers.snapdeploy.app">Vibely</a> &nbsp;|&nbsp;
-  📅 <a href="https://arsalan-ayub786.github.io/responsive-frontend-interface/">Study Planner</a>
-</p>
-
-
-<h2 align="center">✨ Project Showcase</h2>
-
-<p align="center">
-  <a href="https://arsalan-ayub786.github.io/">
-    <img src="showcase-portfolio.svg" width="100%" alt="Portfolio Website" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://aivora-guide.web.app">
-    <img src="showcase-aivora.svg" width="100%" alt="AIVORA" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://sms-arsalan-iub-bwp.web.app">
-    <img src="showcase-sms.svg" width="100%" alt="School Management System" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://shopeasy-arsalan-ccb79.containers.snapdeploy.app">
-    <img src="showcase-ecommerce.svg" width="100%" alt="E-commerce Store" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://vibely-arsalan-ccb79.containers.snapdeploy.app">
-    <img src="showcase-vibely.svg" width="100%" alt="Vibely" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://arsalan-ayub786.github.io/responsive-frontend-interface/">
-    <img src="showcase-planner.svg" width="100%" alt="Study Planner" />
-  </a>
+  <img src="motto-banner.svg" width="100%" alt="Engineer the logic. Design the experience. Grow the reach." />
 </p>
